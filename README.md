@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# AI-Powered Expense Tracker
 
-## Getting Started
+An intelligent, full-stack expense tracking application built with the Next.js, Prisma, and PostgreSQL. This project leverages the power of Google's Gemini AI to provide users with smart financial insights and category suggestions.
 
-First, run the development server:
+**Live Demo:** [https://expense-next-ax96.vercel.app/](https://expense-next-ax96.vercel.app/)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Key Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Secure User Authentication:** Seamless and secure login and registration powered by Clerk.
+- **Full CRUD Functionality:** Easily create, read, update, and delete expenses.
+- **AI-Powered Category Suggestions:** Get intelligent suggestions for expense categories powered by the Gemini AI as you add transactions.
+- **GenAI Financial Insights:** A dedicated "AI Insights" section where Gemini analyzes your overall spending and provides personalized feedback and patterns.
+- **Interactive Dashboard:** Visualize your spending with dynamic and easy-to-understand charts.
+- **Responsive Design:** Fully responsive and accessible on all devices, from mobile phones to desktops.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Frontend:** Next.js, React, Tailwind CSS, Chart.js
+- **Backend:** Next.js (API Routes)
+- **Database & ORM:** PostgreSQL, Prisma
+- **Authentication:** Clerk
+- **AI:** Google Gemini API
 
-## Learn More
+## 🚀 Getting Started
 
-To learn more about Next.js, take a look at the following resources:
+To get a local copy up and running, follow these simple steps.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Prerequisites
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+You must have Node.js, npm (or yarn), and Docker (for PostgreSQL) installed on your machine.
 
-## Deploy on Vercel
+### Local Development
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1.  **Clone the repository**
+    ```sh
+    git clone [https://github.com/Rishabh503/expenseNext.git](https://github.com/Rishabh503/expenseNext.git)
+    cd expenseNext
+    ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2.  **Install dependencies**
+    ```sh
+    npm install
+    ```
+
+3.  **Set up environment variables**
+    Create a `.env` file in the root of the project and add the necessary environment variables. You can use the `.env.example` file as a template.
+    ```env
+    # Clerk Authentication
+    NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
+    CLERK_SECRET_KEY=
+
+    # PostgreSQL Database (via Prisma)
+    DATABASE_URL="postgresql://USER:PASSWORD@HOST:PORT/DATABASE?sslmode=require"
+
+    # Google Gemini AI
+    GEMINI_API_KEY=
+    ```
+
+4.  **Set up the database**
+    Run the Prisma migrations to set up your database schema.
+    ```sh
+    npx prisma migrate dev
+    ```
+
+5.  **Run the development server**
+    ```sh
+    npm run dev
+    ```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
+
+## 📸 Screenshots
+
+*(It is highly recommended to add screenshots of your application here to showcase your work!)*
+
+**Dashboard**
+![Dashboard Screenshot](<path-to-your-screenshot.png>)
+
+**AI Insights**
+![AI Insights Screenshot](<path-to-your-screenshot.png>)
+
+
+## 📬 Contact
+
+Rishabh - [Your LinkedIn/Twitter] - [your-email@example.com]
